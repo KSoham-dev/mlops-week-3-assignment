@@ -1,0 +1,33 @@
+
+?
+!
+__dummy"
+__dummy_idJ
+feast_iris
+ƒ˜¯Çˆ“Ğ-ƒ˜¯Çˆ“Ğ-
+9
+
+iris"iris_idJ
+feast_iris
+ƒ˜¯Ç¨Ü-ƒ˜¯Ç¨Ü-1"$bc078164-ab28-4ed8-b63d-bc3417b69d87*Ñ˜¯Ç€Ì×š2‘
+»
+	iris_data
+feast_irisiris"
+sepal_length"
+sepal_width"
+petal_length"
+petal_width2€£:Ãevent_timestampZ.,raw_data/iris_data_adapted_for_feast.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢,raw_data/iris_data_adapted_for_feast.parquet’ƒ˜¯ÇØúÚ"ƒ˜¯ÇÀÚÀ-@Jú	event_timestampŠfeast.data_source.PushSource¢iris_data_push_sourceÒevent_timestampZ.,raw_data/iris_data_adapted_for_feast.parquet¢,raw_data/iris_data_adapted_for_feast.parquet’ƒ˜¯ÇØúÚ"ƒ˜¯ÇÀÚÀ-’ƒ˜¯Çàıæ"ƒ˜¯Çø¹©-b
+iris_idQ
+ƒ˜¯ÇÈæ-Ñ˜¯Çà¿§š
+‘ ªÆ‘¸ÔÆ
+‘ ªÆ‘¸ÔÆ
+‘ ªÆ‘¸ÔÆR¡
+
+,feast.infra.online_stores.sqlite.SqliteTable"n
+V/home/soham/BS/BS_Material_WSL/Degree/mlops/learn_feast/feast_dir/data/online_store.dbfeast_iris_iris_datab‡	event_timestampŠfeast.data_source.PushSource¢iris_data_push_sourceª
+feast_irisÒevent_timestampZ.,raw_data/iris_data_adapted_for_feast.parquet¢,raw_data/iris_data_adapted_for_feast.parquet’ƒ˜¯ÇØúÚ"ƒ˜¯ÇØúÚ’ƒ˜¯Çàıæ"ƒ˜¯Çø¹©-bĞevent_timestampZ.,raw_data/iris_data_adapted_for_feast.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢,raw_data/iris_data_adapted_for_feast.parquetª
+feast_iris’ƒ˜¯ÇØúÚ"ƒ˜¯ÇÀÚÀ-Š*
+
+
+feast_iris
+ƒ˜¯Ç¨ÿ±ƒ˜¯Ç¨ÿ±
